@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Calculadora de Gorjetas</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>Rachador de Conta 🍽️</h1>
+        <p>Insira os valores abaixo para calcular a gorjeta:</p>
+
+        <label>Valor Total da Conta (R$):</label>
+        <input type="number" id="valorConta" placeholder="Ex: 100.00">
+
+        <label>Porcentagem da Gorjeta (%):</label>
+        <input type="number" id="porcentagemGorjeta" placeholder="Ex: 10">
+
+        <!-- 🆕 NOVO CAMPO: Quantidade de pessoas para dividir -->
+        <label>Dividir por quantas pessoas?</label>
+        <input type="number" id="quantidadePessoas" placeholder="Ex: 2" value="1">
+
+        <button id="botaoCalcular">Calcular Total</button>
+
+        <h2 id="resultado"></h2>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
